@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 import { HiMiniAdjustmentsHorizontal } from "react-icons/hi2";
 import { IoMdSearch } from "react-icons/io";
@@ -7,9 +8,9 @@ const Navbar = () => {
     <nav className="flex items-center justify-between py-4">
       {/* logo */}
       <div className="flex items-center justify-center gap-1">
-        <img
-          width="48"
-          height="48"
+        <Image
+          width={48}
+          height={48}
           src="https://img.icons8.com/fluency/48/graduation-cap.png"
           alt="graduation-cap"
         />
@@ -30,9 +31,9 @@ const Navbar = () => {
 
       {/* profile */}
       <figure>
-        <img
-          width="48"
-          height="48"
+        <Image
+          width={48}
+          height={48}
           src="https://img.icons8.com/fluency/48/user-male-circle--v1.png"
           alt="user-male-circle--v1"
         />

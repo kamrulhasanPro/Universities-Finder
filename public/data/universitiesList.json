@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Harvard University",
+    "country": "USA",
+    "city": "Cambridge, MA",
+    "tuitionFee": 52000,
+    "ranking": 1,
+    "establishedYear": 1636,
+    "type": "Private",
+    "ieltsRequirement": 7.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Harvard_University_Widener_Library.jpg"
+  },
+  {
+    "name": "Stanford University",
+    "country": "USA",
+    "city": "Stanford, CA",
+    "tuitionFee": 50000,
+    "ranking": 2,
+    "establishedYear": 1885,
+    "type": "Private",
+    "ieltsRequirement": 7.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Stanford_University_campus_from_above.jpg"
+  },
+  {
+    "name": "University of Toronto",
+    "country": "Canada",
+    "city": "Toronto, ON",
+    "tuitionFee": 38000,
+    "ranking": 18,
+    "establishedYear": 1827,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/University_of_Toronto_campus.jpg"
+  },
+  {
+    "name": "University of British Columbia",
+    "country": "Canada",
+    "city": "Vancouver, BC",
+    "tuitionFee": 36000,
+    "ranking": 34,
+    "establishedYear": 1908,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/UBC_campus.jpg"
+  },
+  {
+    "name": "University of Oxford",
+    "country": "UK",
+    "city": "Oxford",
+    "tuitionFee": 45000,
+    "ranking": 4,
+    "establishedYear": 1096,
+    "type": "Public",
+    "ieltsRequirement": 7.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Oxford_Radcliffe_Camera.jpg"
+  },
+  {
+    "name": "University of Cambridge",
+    "country": "UK",
+    "city": "Cambridge",
+    "tuitionFee": 44000,
+    "ranking": 5,
+    "establishedYear": 1209,
+    "type": "Public",
+    "ieltsRequirement": 7.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/King%27s_College%2C_Cambridge.jpg"
+  },
+  {
+    "name": "University of Melbourne",
+    "country": "Australia",
+    "city": "Melbourne",
+    "tuitionFee": 42000,
+    "ranking": 14,
+    "establishedYear": 1853,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/University_of_Melbourne_campus.jpg"
+  },
+  {
+    "name": "University of Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "tuitionFee": 41000,
+    "ranking": 19,
+    "establishedYear": 1850,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/University_of_Sydney_quadrangle.jpg"
+  },
+  {
+    "name": "National University of Singapore",
+    "country": "Singapore",
+    "city": "Singapore",
+    "tuitionFee": 30000,
+    "ranking": 8,
+    "establishedYear": 1905,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NUS_University_Town.jpg"
+  },
+  {
+    "name": "Technical University of Munich",
+    "country": "Germany",
+    "city": "Munich",
+    "tuitionFee": 1000,
+    "ranking": 49,
+    "establishedYear": 1868,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": false,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  }
+]

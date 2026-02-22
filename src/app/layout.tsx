@@ -34,7 +34,7 @@ export default function RootLayout({
         </header>
 
         {/* main */}
-        <main className="max-w-7xl w-11/12 mx-auto">{children}</main>
+        <main className="max-w-7xl w-11/12 mx-auto min-h-[calc(100vh-88px)]">{children}</main>
 
         {/* footer */}
         <footer>{/* empty */}</footer>
