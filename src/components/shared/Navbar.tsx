@@ -1,7 +1,8 @@
-import Image from "next/image";
 import React from "react";
-import { HiMiniAdjustmentsHorizontal } from "react-icons/hi2";
+import Image from "next/image";
 import { IoMdSearch } from "react-icons/io";
+import { FilteringSection } from "../sections/FilteringSection";
+import SearchInput from "./SearchInput";
 
 const Navbar = () => {
   return (
@@ -20,13 +21,8 @@ const Navbar = () => {
       {/* SearchOption */}
       <div className="flex items-center justify-center bg-gray-200 py-1 px-3 gap-2 rounded-2xl max-w-96 w-full focus-within:bg-white duration-300 focus-within:shadow">
         <IoMdSearch />
-        <input
-          type="search"
-          name="search"
-          id=""
-          className="outline-none w-full"
-        />
-        <HiMiniAdjustmentsHorizontal />
+       <SearchInput/>
+        <FilteringSection/>
       </div>
 
       {/* profile */}

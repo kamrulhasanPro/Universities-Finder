@@ -2,6 +2,7 @@
   {
     "name": "Harvard University",
     "country": "USA",
+    "region": "North America",
     "city": "Cambridge, MA",
     "tuitionFee": 52000,
     "ranking": 1,
@@ -14,6 +15,7 @@
   {
     "name": "Stanford University",
     "country": "USA",
+    "region": "North America",
     "city": "Stanford, CA",
     "tuitionFee": 50000,
     "ranking": 2,
@@ -26,6 +28,7 @@
   {
     "name": "University of Toronto",
     "country": "Canada",
+    "region": "North America",
     "city": "Toronto, ON",
     "tuitionFee": 38000,
     "ranking": 18,
@@ -38,6 +41,7 @@
   {
     "name": "University of British Columbia",
     "country": "Canada",
+    "region": "North America",
     "city": "Vancouver, BC",
     "tuitionFee": 36000,
     "ranking": 34,
@@ -50,6 +54,7 @@
   {
     "name": "University of Oxford",
     "country": "UK",
+    "region": "Europe",
     "city": "Oxford",
     "tuitionFee": 45000,
     "ranking": 4,
@@ -62,6 +67,7 @@
   {
     "name": "University of Cambridge",
     "country": "UK",
+    "region": "Europe",
     "city": "Cambridge",
     "tuitionFee": 44000,
     "ranking": 5,
@@ -74,6 +80,7 @@
   {
     "name": "University of Melbourne",
     "country": "Australia",
+    "region": "Oceania",
     "city": "Melbourne",
     "tuitionFee": 42000,
     "ranking": 14,
@@ -86,6 +93,7 @@
   {
     "name": "University of Sydney",
     "country": "Australia",
+    "region": "Oceania",
     "city": "Sydney",
     "tuitionFee": 41000,
     "ranking": 19,
@@ -98,6 +106,7 @@
   {
     "name": "National University of Singapore",
     "country": "Singapore",
+    "region": "Asia",
     "city": "Singapore",
     "tuitionFee": 30000,
     "ranking": 8,
@@ -108,8 +117,22 @@
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NUS_University_Town.jpg"
   },
   {
+    "name": "Nanyang Technological University",
+    "country": "Singapore",
+    "region": "Asia",
+    "city": "Singapore",
+    "tuitionFee": 29000,
+    "ranking": 26,
+    "establishedYear": 1991,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NUS_University_Town.jpg"
+  },
+  {
     "name": "Technical University of Munich",
     "country": "Germany",
+    "region": "Europe",
     "city": "Munich",
     "tuitionFee": 1000,
     "ranking": 49,
@@ -117,6 +140,123 @@
     "type": "Public",
     "ieltsRequirement": 6.5,
     "scholarshipAvailable": false,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "Heidelberg University",
+    "country": "Germany",
+    "region": "Europe",
+    "city": "Heidelberg",
+    "tuitionFee": 1500,
+    "ranking": 64,
+    "establishedYear": 1386,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": false,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "University of Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "city": "Amsterdam",
+    "tuitionFee": 15000,
+    "ranking": 55,
+    "establishedYear": 1632,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "Delft University of Technology",
+    "country": "Netherlands",
+    "region": "Europe",
+    "city": "Delft",
+    "tuitionFee": 16000,
+    "ranking": 61,
+    "establishedYear": 1842,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "University of Tokyo",
+    "country": "Japan",
+    "region": "Asia",
+    "city": "Tokyo",
+    "tuitionFee": 12000,
+    "ranking": 23,
+    "establishedYear": 1877,
+    "type": "Public",
+    "ieltsRequirement": 6.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "Kyoto University",
+    "country": "Japan",
+    "region": "Asia",
+    "city": "Kyoto",
+    "tuitionFee": 11000,
+    "ranking": 33,
+    "establishedYear": 1897,
+    "type": "Public",
+    "ieltsRequirement": 6.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "Seoul National University",
+    "country": "South Korea",
+    "region": "Asia",
+    "city": "Seoul",
+    "tuitionFee": 9000,
+    "ranking": 29,
+    "establishedYear": 1946,
+    "type": "Public",
+    "ieltsRequirement": 6.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "KAIST",
+    "country": "South Korea",
+    "region": "Asia",
+    "city": "Daejeon",
+    "tuitionFee": 8000,
+    "ranking": 41,
+    "establishedYear": 1971,
+    "type": "Public",
+    "ieltsRequirement": 6.0,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "University of Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "city": "Hong Kong",
+    "tuitionFee": 22000,
+    "ranking": 21,
+    "establishedYear": 1911,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
+  },
+  {
+    "name": "Chinese University of Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "city": "Hong Kong",
+    "tuitionFee": 21000,
+    "ranking": 38,
+    "establishedYear": 1963,
+    "type": "Public",
+    "ieltsRequirement": 6.5,
+    "scholarshipAvailable": true,
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/TUM_Main_Campus.jpg"
   }
 ]

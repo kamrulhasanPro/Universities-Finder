@@ -2,6 +2,7 @@
 export interface University {
   name: string;
   country: string;
+  region: string;
   city: string;
   tuitionFee: number;
   ranking: number;

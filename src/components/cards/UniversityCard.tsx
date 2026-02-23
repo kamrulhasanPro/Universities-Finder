@@ -10,6 +10,7 @@ import {
   FaLanguage,
   FaGift,
 } from "react-icons/fa";
+import { Button } from "../ui/button";
 
 type Props = {
   university: University;
@@ -100,25 +101,9 @@ export default function UniversityCard({
             </span>
           </div> */}
         </div>
-        <div className="flex gap-2">
-          <button
-            className={`w-full rounded-lg px-4 py-2 text-sm font-medium transition
-            ${
-              selected
-                ? "bg-green-600 text-white"
-                : "bg-blue-600 text-white hover:bg-blue-700"
-            }
-          `}
-          >
-            See Details
-          </button>
-          <button className={`w-full  rounded-lg px-4 py-2 text-sm font-medium transition
-            ${
-              selected
-                ? "bg-green-600 text-white"
-                : "bg-blue-200 text-gray-400 hover:bg-blue-700"
-            }
-          `}>Select</button>
+        <div className="flex gap-2 justify-between items-center w-full">
+          <Button className="flex-1">Details</Button>
+          <Button className="bg-primary/50 flex-1">Select</Button>
         </div>
 
         {/* Compare Button */}
