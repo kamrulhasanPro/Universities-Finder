@@ -10,7 +10,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { Field, FieldGroup } from "@/components/ui/field";
+import { Field } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { DialogClose, DialogFooter } from "../ui/dialog";
@@ -35,10 +35,16 @@ const FilterForm = () => {
     "Africa",
   ];
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const params = new URLSearchParams(searchParams.toString());
-    const form = e.target;
+    const form = e.target as HTMLFormElement & {
+      region: { value: string };
+      rank: { value: string };
+      sort: { value: string };
+      minRange: { value: string };
+      maxRange: { value: string };
+    };
 
     const region = form.region.value;
     const ranking = form.rank.value;

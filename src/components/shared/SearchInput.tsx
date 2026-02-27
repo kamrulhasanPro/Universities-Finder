@@ -1,6 +1,6 @@
 "use client";
 import { useRouter, useSearchParams } from "next/navigation";
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 
 const SearchInput = () => {
   const searchParams = useSearchParams();
@@ -11,9 +11,10 @@ const SearchInput = () => {
     // router.push(`?search=${encodeURIComponent(value)}`);
   }
 
-  const handleSearch = (e) => {
+  const handleSearch = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const value = e.target.search.value;
+    const form = e.target as HTMLFormElement & { search: { value: string } };
+    const value = form.search.value;
     const params = new URLSearchParams(searchParams.toString());
     if (value) {
       params.set("search", value);

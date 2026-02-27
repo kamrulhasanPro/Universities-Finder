@@ -1,3 +1,4 @@
+import React from "react";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Navbar from "@/components/shared/Navbar";
@@ -32,7 +33,9 @@ export default function RootLayout({
         <CompareProvider>
           {/* header */}
           <header className="max-w-7xl w-11/12 mx-auto">
-            <Navbar />
+            <React.Suspense fallback={null}>
+              <Navbar />
+            </React.Suspense>
           </header>
 
           {/* main */}

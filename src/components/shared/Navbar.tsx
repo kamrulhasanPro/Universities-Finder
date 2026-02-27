@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 import Image from "next/image";
 import { IoMdSearch } from "react-icons/io";
@@ -21,8 +23,8 @@ const Navbar = () => {
       {/* SearchOption */}
       <div className="flex items-center justify-center bg-gray-200 py-1 px-3 gap-2 rounded-2xl max-w-96 w-full focus-within:bg-white duration-300 focus-within:shadow">
         <IoMdSearch />
-       <SearchInput/>
-        <FilteringSection/>
+        <SearchInput />
+        <FilteringSection />
       </div>
 
       {/* profile */}

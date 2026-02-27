@@ -51,11 +51,11 @@ export default function UniversityCard({ university }: Props) {
       <div className="flex gap-2 grow items-start">
         <div className="w-12 h-12 rounded-xl overflow-hidden shrink-0 relative">
           <Image
-            // src={
-            //   // university.image ||
-            //   "https://cdn.brandfetch.io/idgP1KuU-N/w/800/h/949/theme/dark/symbol.png?c=1dxbfHSJFAPEGdCLU4o5B"
-            // }
-            src="https://cdn.brandfetch.io/idgP1KuU-N/w/800/h/949/theme/dark/symbol.png?c=1dxbfHSJFAPEGdCLU4o5B"
+            src={
+              university.image ||
+              "https://cdn.brandfetch.io/idgP1KuU-N/w/800/h/949/theme/dark/symbol.png?c=1dxbfHSJFAPEGdCLU4o5B"
+            }
+            // src="https://cdn.brandfetch.io/idgP1KuU-N/w/800/h/949/theme/dark/symbol.png?c=1dxbfHSJFAPEGdCLU4o5B"
             alt={`${university.name} campus`}
             width={48}
             height={48}
