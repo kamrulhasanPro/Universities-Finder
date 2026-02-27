@@ -14,8 +14,14 @@ const SearchInput = () => {
   const handleSearch = (e) => {
     e.preventDefault();
     const value = e.target.search.value;
+    const params = new URLSearchParams(searchParams.toString());
+    if (value) {
+      params.set("search", value);
+    } else {
+      params.delete("search");
+    }
 
-    router.push(`?search=${encodeURIComponent(value)}`);
+    router.push(`?${params.toString()}`);
   };
   return (
     <form onSubmit={handleSearch} className="w-full">

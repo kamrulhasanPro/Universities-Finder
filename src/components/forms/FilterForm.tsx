@@ -87,7 +87,45 @@ const FilterForm = () => {
   };
   return (
     <>
+      {/* compute active filters from current params */}
+      {/** active filters badges and quick clear appear when any filter is set */}
       <form ref={formRef} onSubmit={handleSubmit} className="space-y-3">
+        {(() => {
+          const active: Array<string> = [];
+          if (regionParam && regionParam !== "all")
+            active.push(`Region: ${regionParam}`);
+          if (rankingParam && rankingParam !== "all")
+            active.push(`Ranking: Top ${rankingParam}`);
+          if (sortParam) active.push(`Sort: ${sortParam}`);
+          if (minRangeParam) active.push(`Min: $${minRangeParam}`);
+          if (maxRangeParam) active.push(`Max: $${maxRangeParam}`);
+
+          if (active.length === 0) return null;
+
+          return (
+            <div className="flex items-center gap-2 mb-2">
+              <div className="flex-1 flex flex-wrap gap-2">
+                {active.map((label, i) => (
+                  <span
+                    key={i}
+                    className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-sm border border-indigo-100"
+                  >
+                    {label}
+                  </span>
+                ))}
+              </div>
+              <div>
+                <Button
+                  variant="ghost"
+                  onClick={handleReset}
+                  className="text-sm"
+                >
+                  Clear All
+                </Button>
+              </div>
+            </div>
+          );
+        })()}
         {/* region & ranking */}
         <div className="flex gap-2">
           {/* Region */}
@@ -155,7 +193,7 @@ const FilterForm = () => {
             <Label>Sort</Label>
             <Select name="sort" defaultValue={sortParam}>
               <SelectTrigger className="w-full">
-                <SelectValue placeholder="Ranking" />
+                <SelectValue placeholder="Sorting" />
               </SelectTrigger>
               <SelectContent>
                 <SelectGroup>

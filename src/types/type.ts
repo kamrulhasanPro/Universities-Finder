@@ -1,5 +1,8 @@
 // universities card
 export interface University {
+  // MongoDB document id (stringified) – optional on the client but provided by the API
+  _id?: string;
+
   name: string;
   country: string;
   region: string;

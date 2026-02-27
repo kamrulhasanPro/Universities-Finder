@@ -1,51 +1,82 @@
 "use client";
 
+import React, { useState } from "react";
 import Image from "next/image";
 import { University } from "@/types/type";
 import {
   FaUniversity,
   FaMoneyBillWave,
   FaTrophy,
-  FaCalendarAlt,
-  FaLanguage,
-  FaGift,
+  FaCheck,
 } from "react-icons/fa";
 import { Button } from "../ui/button";
+import { useCompare } from "@/context/CompareContext";
+import UniversityDetailsModal from "@/components/modals/UniversityDetailsModal";
 
 type Props = {
   university: University;
-  selected?: boolean;
-  disabled?: boolean;
-  onSelect?: (university: University) => void;
 };
 
-export default function UniversityCard({
-  university,
-  selected,
-  disabled,
-  onSelect,
-}: Props) {
-  return (
-    <div className="rounded-xl bg-[#f4f8ff] hover:bg-gray-200 transition shadow-sm hover:shadow-md transition p-2 flex flex-col">
-      {/* Image */}
-      <div className="flex gap-2 grow">
-        <img
-          //   src={university.image}
-          src={
-            "https://cdn.brandfetch.io/idgP1KuU-N/w/800/h/949/theme/dark/symbol.png?c=1dxbfHSJFAPEGdCLU4o5B"
-          }
-          alt={`${university.name} campus`}
-          height={48}
-          width={48}
-          className="w-12 h-12 rounded-xl"
-        />
+export default function UniversityCard({ university }: Props) {
+  const [showDetails, setShowDetails] = useState(false);
+  const { selected, addUniversity, removeUniversity, isSelected } =
+    useCompare();
+  const isUniversitySelected = isSelected(university.name);
+  const isSelectionFull = selected.length >= 2 && !isUniversitySelected;
 
-        <div>
+  const handleSelectToggle = () => {
+    if (isUniversitySelected) {
+      removeUniversity(university.name);
+    } else {
+      addUniversity(university);
+    }
+  };
+
+  return (
+    <div
+      role="article"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if ((e.key === "Enter" || e.key === " ") && university._id) {
+          setShowDetails(true);
+        }
+      }}
+      className={`rounded-xl transform transition-transform duration-200 shadow-sm hover:shadow-md hover:scale-105 focus:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-300 p-3 flex flex-col h-full ${
+        isUniversitySelected
+          ? "bg-green-100 border-2 border-green-500"
+          : "bg-[#f4f8ff] hover:bg-gray-200 border-2 border-transparent"
+      }`}
+    >
+      {/* Image */}
+      <div className="flex gap-2 grow items-start">
+        <div className="w-12 h-12 rounded-xl overflow-hidden shrink-0 relative">
+          <Image
+            // src={
+            //   // university.image ||
+            //   "https://cdn.brandfetch.io/idgP1KuU-N/w/800/h/949/theme/dark/symbol.png?c=1dxbfHSJFAPEGdCLU4o5B"
+            // }
+            src="https://cdn.brandfetch.io/idgP1KuU-N/w/800/h/949/theme/dark/symbol.png?c=1dxbfHSJFAPEGdCLU4o5B"
+            alt={`${university.name} campus`}
+            width={48}
+            height={48}
+            className="object-cover"
+          />
+        </div>
+
+        <div className="flex-1">
           <h2 className="text-lg font-semibold">{university.name}</h2>
           <p className="text-sm text-gray-600">
             {university.city}, {university.country}
           </p>
         </div>
+
+        {isUniversitySelected && (
+          <div className="flex items-start">
+            <div className="bg-green-500 text-white rounded-full p-1">
+              <FaCheck size={12} />
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Content */}
@@ -72,56 +103,47 @@ export default function UniversityCard({
               <strong>Ranking:</strong> #{university.ranking}
             </span>
           </div>
-          {/* 
-          <div className="flex items-center gap-2">
-            <FaCalendarAlt className="text-purple-600" />
-            <span>
-              <strong>Established:</strong> {university.establishedYear}
-            </span>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <FaLanguage className="text-indigo-600" />
-            <span>
-              <strong>IELTS:</strong> {university.ieltsRequirement}+
-            </span>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <FaGift
-              className={
-                university.scholarshipAvailable
-                  ? "text-green-600"
-                  : "text-gray-400"
+        </div>
+        <div className="flex gap-2  justify-between items-center w-full">
+          <Button
+            className="flex-1 cursor-pointer"
+            variant="outline"
+            aria-label={`View details for ${university.name}`}
+            onClick={() => {
+              if (university._id) {
+                setShowDetails(true);
               }
-            />
-            <span>
-              <strong>Scholarship:</strong>{" "}
-              {university.scholarshipAvailable ? "Available" : "Not Available"}
-            </span>
-          </div> */}
+            }}
+          >
+            Details
+          </Button>
+          <Button
+            className={`flex-1 transition ${
+              isUniversitySelected
+                ? "bg-green-600 hover:bg-green-700 text-white"
+                : isSelectionFull
+                  ? "bg-gray-400 cursor-not-allowed text-gray-200"
+                  : "bg-blue-600 hover:bg-blue-700 text-white"
+            } cursor-pointer`}
+            onClick={handleSelectToggle}
+            disabled={isSelectionFull}
+          >
+            {isUniversitySelected
+              ? "Selected"
+              : isSelectionFull
+                ? "Max 2"
+                : "Select"}
+          </Button>
         </div>
-        <div className="flex gap-2 justify-between items-center w-full">
-          <Button className="flex-1">Details</Button>
-          <Button className="bg-primary/50 flex-1">Select</Button>
-        </div>
-
-        {/* Compare Button */}
-        {/* <button
-          disabled={disabled}
-          onClick={() => onSelect(university)}
-          className={`w-full mt-3 rounded-lg px-4 py-2 text-sm font-medium transition
-            ${
-              selected
-                ? "bg-green-600 text-white"
-                : "bg-blue-600 text-white hover:bg-blue-700"
-            }
-            ${disabled && !selected ? "opacity-50 cursor-not-allowed" : ""}
-          `}
-        >
-          {selected ? "Selected for Compare" : "Select to Compare"}
-        </button> */}
       </div>
+
+      {/* Details Modal */}
+      {showDetails && university._id && (
+        <UniversityDetailsModal
+          universityId={university._id}
+          onClose={() => setShowDetails(false)}
+        />
+      )}
     </div>
   );
 }
